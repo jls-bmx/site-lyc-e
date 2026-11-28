@@ -6,7 +6,7 @@ import Apropos from './pages/Apropos';
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/site-lyc-e">
       <Routes>
         <Route path="/" element={<Accueil />} />
         <Route path="/passions" element={<Passions />} />
